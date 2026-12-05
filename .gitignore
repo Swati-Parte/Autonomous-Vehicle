@@ -1,0 +1,39 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Large local datasets and archives (e.g., 22 GB TuSimple dataset)
+datasets/
+Dataset/
+data/raw/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Generated pipeline and validation outputs
+outputs/
+Lane-Detection/outputs/
+Dataset-Management/reports/*.txt
+Dataset-Management/reports/*.csv
+
+# Local environment secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,3 @@
+filename,input_dimensions,mask_status,apply_status,roi_pixels,retained_edge_pixels,mask_output_path,masked_edges_output_path,overall_status,error_message
+Daytrippin' Archives_edges.png,920x736x1,success,success,274138,10470,C:\Users\DELL\OneDrive\Desktop\Lane detection\outputs\roi\masks\Daytrippin' Archives_mask.png,C:\Users\DELL\OneDrive\Desktop\Lane detection\outputs\roi\masked_edges\Daytrippin' Archives_masked_edges.png,success,
+download (6)_edges.png,981x736x1,success,success,292166,20276,C:\Users\DELL\OneDrive\Desktop\Lane detection\outputs\roi\masks\download (6)_mask.png,C:\Users\DELL\OneDrive\Desktop\Lane detection\outputs\roi\masked_edges\download (6)_masked_edges.png,success,

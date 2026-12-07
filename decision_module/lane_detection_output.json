@@ -1,0 +1,11 @@
+
+{
+    "lane": {
+        "detected": true,
+        "left_lane_detected": true,
+        "right_lane_detected": true,
+        "vehicle_in_lane": true
+    },
+    "road_clear": true,
+    "safe_path_confirmed": true
+}

@@ -1,0 +1,14 @@
+{
+    "lane": {
+        "detected": false
+    },
+    "road_clear": false,
+    "safe_path_confirmed": false,
+    "objects": [
+        {
+            "label": "car",
+            "confidence": 0.91,
+            "in_path": true
+        }
+    ]
+}

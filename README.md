@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="autonomous-vehicle-banner.png"
+<<p align="center">
+  <img src="autonomous-vehicle-banner"
        alt="AI Based Autonomous Self-Driving Car"
        width="100%">
 </p>
